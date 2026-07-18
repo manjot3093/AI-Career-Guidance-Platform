@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --ink: #12191A;
+  --paper: #F2EFE6;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+::selection {
+  background-color: #C79A3D;
+  color: #12191A;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #C79A3D;
+  outline-offset: 2px;
+}
